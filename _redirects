@@ -1,0 +1,3 @@
+/img/* /img/:splat 200
+/img2/* /img2/:splat 200
+/newimg/* /newimg/:splat 200
