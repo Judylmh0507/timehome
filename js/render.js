@@ -50,7 +50,7 @@ function renderProducts(containerId, cat, onlyFeatured, limit) {
       + '<div class="product-card" style="display:flex;flex-direction:column;">'
       +   '<a href="' + detailUrl(p.id) + '" style="text-decoration:none;color:inherit;">'
       +     '<div class="img-wrap">'
-      +       '<img src="' + imgPath(p.images[0]) + '" alt="' + p.name + '" loading="lazy">'
+      +       '<img src="' + imgPath(p.images[0]) + '" alt="' + p.name + '" loading="lazy" style="width:100%; height:220px; object-fit:contain; background:#f9f9f9;">'
       +       saveBadge
       +     '</div>'
       +     '<h3>' + p.name + '</h3>'
